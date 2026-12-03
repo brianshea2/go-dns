@@ -3,9 +3,9 @@ module github.com/miekg/dns
 go 1.27.0
 
 require (
-	golang.org/x/net v0.58.0
-	golang.org/x/sync v0.22.0
-	golang.org/x/sys v0.47.0
+	golang.org/x/net v0.63.0
+	golang.org/x/sync v0.23.0
+	golang.org/x/sys v0.50.0
 )
 
 // used for go:generate
